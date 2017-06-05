@@ -12,4 +12,17 @@ Games require graphics! Sprites act as placeholders for these graphics and will 
 
 Remember that these are just guidelines! MotorEngine™ supports sprite scaling so it won't be impossible to fix weird sizing later on.
 
+## **Objects:**
+Objects are most of what can be interacted with. Objects make many things, objects can be the ground that your character walks on, an enemy that your character must defeat, obstacles and traps to cause problems for the characters, to the character itself!
+The objects all share some things, every object has a "hit box" (The space which the object occupies), this hit box consists of two numbers, the width and the height. Every object will have these features, but fear not brave coder: this will not limit your game in any way. You can still give some objects that you choose a virtual life, you can give them movement, and textures.
+Remember: In order for any interactions, you will need an object and an event to handle this.
+What is an event you ask? Well it is an...
+
+
+## **Events:**
+An event is something that happens, it can be based off of the player clicking a button or hitting a key, or a random number being selected by the computer.
+An event is the trigger for the computer to do something, you should think about what events you will need; if you want something to happen when you press a key, you will need a Key-event (and to register a key); if you want something to happen when two hit boxes collide, you will need a different kind of event.
+If you have an idea for something that you want, but don't know how to do it, call Carson just by shouting his name until he hears it. Don't worry, he will eventually*.
+
+*he might not.
 
