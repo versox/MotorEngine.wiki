@@ -1,5 +1,6 @@
-# **The Motor Engine Wiki:**
-[Planning Your Game](https://github.com/versox/MotorEngine/wiki/Planning-Game)
+# **Welcome to the Motor Engine Wiki!**
+Contents:
+1: [Planning Your Game](https://github.com/versox/MotorEngine/wiki/Planning)
 
 
 
