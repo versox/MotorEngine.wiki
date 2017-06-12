@@ -1,7 +1,7 @@
 ### **Welcome to the Motor Engine Wiki!**
 ## Start Here:
 
-**1: ** [Planning](https://github.com/versox/MotorEngine/wiki/Planning)
+1:  [Planning](https://github.com/versox/MotorEngine/wiki/Planning)
 
 **2: ** [Setting Up Your Environment](https://github.com/versox/MotorEngine/wiki/Planning)
 
