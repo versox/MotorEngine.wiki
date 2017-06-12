@@ -2,7 +2,7 @@
 
 **1-** [Planning](https://github.com/versox/MotorEngine/wiki/Planning)
 
-**2-** [Setting Up Your Environment](https://github.com/versox/MotorEngine/wiki/Planning)
+**2-** [Setting Up Your Environment](https://github.com/versox/MotorEngine/wiki/Setting-Up-Your-Environment)
 
 **3-** [Making A Basic Game](https://github.com/versox/MotorEngine/wiki/Planning)
 
