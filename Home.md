@@ -1,5 +1,5 @@
 # **The Motor Engine Wiki:**
-[Planning Your Game](https://github.com/versox/MotorEngine/wiki/Planning-Your-Game)
+[Planning Your Game](https://github.com/versox/MotorEngine/wiki/Planning-Game)
 
 
 
