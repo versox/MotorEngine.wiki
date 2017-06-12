@@ -12,15 +12,15 @@
 
 ## Reference:
 
-* [Game](https://github.com/versox/MotorEngine/wiki/Planning)
+- [Game](https://github.com/versox/MotorEngine/wiki/Planning)
 
-* [Scene](https://github.com/versox/MotorEngine/wiki/Planning)
+- [Scene](https://github.com/versox/MotorEngine/wiki/Planning)
 
-* [Sprite](https://github.com/versox/MotorEngine/wiki/Planning)
+- [Sprite](https://github.com/versox/MotorEngine/wiki/Planning)
 
-* [Object](https://github.com/versox/MotorEngine/wiki/Planning)
+- [Object](https://github.com/versox/MotorEngine/wiki/Planning)
 
-* [EventHandler](https://github.com/versox/MotorEngine/wiki/Planning)
+- [EventHandler](https://github.com/versox/MotorEngine/wiki/Planning)
 
 
 
