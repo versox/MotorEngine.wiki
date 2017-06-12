@@ -1,5 +1,5 @@
 # **Welcome to the Motor Engine Wiki!**
-Contents:
+## Start Here:
 
 **1:** [Planning](https://github.com/versox/MotorEngine/wiki/Planning)
 
