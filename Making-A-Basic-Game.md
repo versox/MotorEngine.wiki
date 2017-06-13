@@ -7,3 +7,5 @@ The game object accepts optional arguments that will change how your game works.
 
 ![](https://lh4.googleusercontent.com/VyI0JMhHpmubY4M_o_m-Go33_yR5ubA6emK5rGoTzMc0BYxuIB-z2yvauwB1fW9GIPngPRpxRTdJIhQ=w1280-h918-rw)
 
+# Scene
+
