@@ -1,1 +1,0 @@
-The game object will be your best friend while making a game. It is the main object of Motor Engine and is used to create other Motor Engine objects you will use later on. 
