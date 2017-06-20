@@ -23,3 +23,6 @@ What is an event you ask? Well it is an...
 An event is something that happens, it can be based off of the player clicking a button or hitting a key, or a random number being selected by the computer.
 An event is the trigger for the computer to do something, you should think about what events you will need; if you want something to happen when you press a key, you will need a Key-event (and to register a key); if you want something to happen when two hit boxes collide, you will need a different kind of event.
 
+Bottom line is:
+Think about what you want your game to do and what you will need in order to accomplish that.
+
