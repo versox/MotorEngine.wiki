@@ -10,18 +10,5 @@
 
 
 
-## Reference:
-
-- [Game](https://github.com/versox/MotorEngine/wiki/Planning)
-
-- [Scene](https://github.com/versox/MotorEngine/wiki/Planning)
-
-- [Sprite](https://github.com/versox/MotorEngine/wiki/Planning)
-
-- [Object](https://github.com/versox/MotorEngine/wiki/Planning)
-
-- [EventHandler](https://github.com/versox/MotorEngine/wiki/Planning)
-
-
 
 ![](http://play.thomasandfriends.com/en-us/Images/body_tcm1399-198179.png)
