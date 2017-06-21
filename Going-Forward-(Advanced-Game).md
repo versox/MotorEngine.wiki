@@ -5,9 +5,3 @@ An advanced game can contain anything that you wanted to do previously, but were
 A sprite sheet is a single picture containing smaller images, each showing other textures (whether they be for other objects, or animation frames for the same object). You can a rectangle selecting what part of this will be shown, and cycle through different parts of it when a trigger event to move it is called.
 
 You can improve events by adding more options to the event handler, such as combinations of keys, keys held, or mouse events. The event codes for these can be found online, but actually implementing them will be difficult.
-
-
----
-
-Enjoy your future in coding, game maker to be!
-- MotorEngine Development Team
